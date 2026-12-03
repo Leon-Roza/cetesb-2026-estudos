@@ -149,7 +149,8 @@ window.COURSE_MODULES_TECNICO_SPEC.push(
       { t: 'Compras e transporte', b: ['Requisição e cotação', 'Seleção de fornecedores', 'Modais de transporte', 'Trade-offs de custo e serviço'] }
     ],
     videos: [
-      { t: 'Administração de materiais e estoques', search: 'administração de materiais gestão de estoques curva ABC ponto de pedido aula concurso', ch: 'Busca curada no YouTube', why: 'Base de estoques, curva ABC e ponto de pedido.' },
+      { t: 'Curva ABC na gestão de estoques', id: 'WMeYTyHHONw', ch: 'Aprendendo Gestão', why: 'Explica a classificação ABC, o princípio de Pareto e um exemplo completo.' },
+      { t: 'Curva ABC e gestão de estoque', id: 'QC9HYIt2XoM', ch: 'FM2S Educação e Consultoria', why: 'Aplicação prática da curva ABC e políticas de estoque.' },
       { t: 'PEPS, UEPS e custo médio', search: 'PEPS UEPS custo médio estoque aula exercícios', ch: 'Busca curada no YouTube', why: 'Métodos de avaliação de estoque com exemplos.' },
       { t: 'Logística e transportes', search: 'logística transportes modais trade-offs aula administração', ch: 'Busca curada no YouTube', why: 'Modais, custos e nível de serviço.' }
     ],
@@ -266,8 +267,9 @@ window.COURSE_MODULES_TECNICO_SPEC.push(
       { t: 'Fiscalização', b: ['Gestor e fiscais', 'Registro de ocorrências', 'Medições e qualidade', 'Sanções e extinção'] }
     ],
     videos: [
-      { t: 'Lei 13.303/2016: licitações das estatais', search: 'Lei 13.303/2016 licitações estatais modalidades critérios aula concurso', ch: 'Busca curada no YouTube', why: 'Visão geral da lei e das modalidades.' },
-      { t: 'Dispensa e inexigibilidade', search: 'dispensa inexigibilidade Lei 13.303 estatais aula', ch: 'Busca curada no YouTube', why: 'Diferencia as hipóteses de contratação direta.' },
+      { t: 'Lei 13.303/2016: procedimento de licitação', id: 'df_0zEB5L1I', ch: 'CPWS Concursos', why: 'Abrangência, modos de disputa e procedimento na Lei das Estatais.' },
+      { t: 'Lei 13.303/2016: âmbito de aplicação', id: 'Ivy05IBLg9o', ch: 'TecConcursos', why: 'Regime jurídico das empresas estatais e relação com a Lei 14.133/2021.' },
+      { t: 'Licitações para concursos de nível médio', id: 'CmghqRLURW4', ch: 'Estratégia Concursos / Prof. Herbert Almeida', why: 'Modalidades e critérios, com ressalvas para as estatais.' },
       { t: 'Gestão e fiscalização de contratos', search: 'gestão fiscalização contratos administrativos gestor fiscal aula concurso', ch: 'Busca curada no YouTube', why: 'Papéis, acompanhamento e sanções.' }
     ],
     quiz: [

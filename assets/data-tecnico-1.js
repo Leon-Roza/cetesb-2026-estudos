@@ -61,7 +61,8 @@ window.MODULE_MAT = {
     { t: 'Lógica', b: ['Sequências e padrões', 'Diagramas de conjuntos', 'Negação de proposições', 'Regressão: desfazer operações'] }
   ],
   videos: [
-    { t: 'Matemática para concursos: porcentagem e juros', search: 'porcentagem juros simples compostos matemática concurso aula', ch: 'Busca curada no YouTube', why: 'Base de porcentagem, acréscimos, descontos e juros.' },
+    { t: 'Juros simples e compostos', id: 'lnh09dvl9fI', ch: 'Prep Concursos / Prof. Felippe Loureiro', why: 'Explica as fórmulas e a diferença entre juros simples e compostos.' },
+    { t: 'Porcentagem: aumentos e descontos', id: 'rBrZntAZLqY', ch: 'Curso Enem Gratuito', why: 'Base de porcentagem, porcentagem de porcentagem e variações sucessivas.' },
     { t: 'Regra de três e proporção', search: 'regra de três simples composta proporção aula concurso', ch: 'Busca curada no YouTube', why: 'Resolução de problemas com grandezas proporcionais.' },
     { t: 'Raciocínio lógico: sequências e diagramas', search: 'raciocínio lógico sequências diagramas lógicos aula concurso', ch: 'Busca curada no YouTube', why: 'Padrões, conjuntos e argumentação.' }
   ],
@@ -190,8 +191,9 @@ window.COURSE_MODULES_TECNICO_SPEC.push(
       { t: 'Poderes', b: ['Hierárquico', 'Disciplinar', 'Regulamentar', 'De polícia'] }
     ],
     videos: [
-      { t: 'Direito administrativo: organização da Administração', search: 'organização administrativa centralização descentralização concentração desconcentração aula concurso', ch: 'Busca curada no YouTube', why: 'Base para as questões de administração direta e indireta.' },
-      { t: 'Ato administrativo', search: 'ato administrativo requisitos atributos espécies revogação invalidação aula concurso', ch: 'Busca curada no YouTube', why: 'Elementos, atributos e formas de extinção.' },
+      { t: 'Atos administrativos: requisitos e atributos', id: 'XD192wPUK6U', ch: 'Fórmula da Aprovação / Prof. Gabriela Xavier', why: 'Percorre competência, finalidade, forma, motivo, objeto e os atributos.' },
+      { t: 'Administração indireta e estatais', id: 'Wi-Zy9IrdSs', ch: 'TecConcursos', why: 'Autarquias, fundações, empresas públicas e sociedades de economia mista.' },
+      { t: 'Atos administrativos: resumo e classificação', id: 'L2lXiq54qno', ch: 'Me Julga / Cíntia Brunelli', why: 'Revisão de conceito, espécies e classificação.' },
       { t: 'Agentes públicos e acumulação', search: 'agentes públicos cargo emprego função acumulação de cargos aula concurso', ch: 'Busca curada no YouTube', why: 'Diferenças entre cargo, emprego e função e hipóteses de acumulação.' }
     ],
     quiz: [
