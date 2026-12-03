@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CETESB 2026 | Analista Ambiental e Técnico Administrativo</title>
+<meta name="description" content="Curso interativo para o concurso CETESB 2026: Analista Ambiental (Engenharia Ambiental e Sanitária) e Técnico Administrativo. Resumos, slides, videoaulas e questões com pontuação.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark" id="brandMark">G</div>
+      <div class="brand-text">
+        <strong>CETESB 2026</strong>
+        <span id="brandCargo">Analista Ambiental</span>
+        <small id="brandSpec">Eng. Ambiental e Sanitária</small>
+      </div>
+    </div>
+
+    <div class="cargo-switch" id="cargoSwitch">
+      <button class="cargo-btn active" data-cargo="analista">Analista Ambiental</button>
+      <button class="cargo-btn" data-cargo="tecnico">Técnico Administrativo</button>
+    </div>
+
+    <nav class="nav" id="mainNav">
+      <a href="#/dashboard" data-nav="dashboard" class="nav-link">
+        <span class="nav-ico">01</span><span>Painel</span>
+      </a>
+      <a href="#/trilha" data-nav="trilha" class="nav-link">
+        <span class="nav-ico">02</span><span>Trilha de estudo</span>
+      </a>
+      <a href="#/simulado" data-nav="simulado" class="nav-link">
+        <span class="nav-ico">03</span><span>Simulados</span>
+      </a>
+      <a href="#/cronograma" data-nav="cronograma" class="nav-link">
+        <span class="nav-ico">04</span><span>Cronograma</span>
+      </a>
+      <a href="#/provas" data-nav="provas" class="nav-link">
+        <span class="nav-ico">05</span><span>Provas anteriores</span>
+      </a>
+      <a href="#/sobre" data-nav="sobre" class="nav-link">
+        <span class="nav-ico">06</span><span>Fontes e método</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="xp-box">
+        <div class="xp-top"><span id="sideLevel">Nível 1</span><span id="sideXp">0 XP</span></div>
+        <div class="xp-bar"><i id="sideXpBar"></i></div>
+      </div>
+      <button class="ghost-btn small" id="resetBtn">Zerar progresso</button>
+    </div>
+  </aside>
+
+  <div class="main-wrap">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div class="topbar-title" id="topbarTitle">Painel</div>
+      <div class="topbar-right">
+        <div class="streak" title="Dias consecutivos de estudo">
+          <span class="streak-dot"></span><span id="streakVal">0 dias</span>
+        </div>
+        <div class="pill" id="countdownPill">-- dias</div>
+      </div>
+    </header>
+
+    <main id="view" class="view"></main>
+  </div>
+</div>
+
+<div class="modal" id="slideModal" aria-hidden="true">
+  <div class="modal-box slides-box">
+    <div class="modal-head">
+      <div>
+        <div class="eyebrow" id="slideKicker">Slides</div>
+        <h3 id="slideTitle">Aula</h3>
+      </div>
+      <button class="icon-btn" id="slideClose" aria-label="Fechar">✕</button>
+    </div>
+    <div class="slide-stage" id="slideStage"></div>
+    <div class="slide-foot">
+      <button class="ghost-btn" id="slidePrev">Anterior</button>
+      <div class="slide-dots" id="slideDots"></div>
+      <button class="primary-btn" id="slideNext">Próximo</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script src="assets/data-basicos.js"></script>
+<script src="assets/data-ambiental-1.js"></script>
+<script src="assets/data-ambiental-2.js"></script>
+<script src="assets/data-ambiental-3.js"></script>
+<script src="assets/data-tecnico-1.js"></script>
+<script src="assets/data-tecnico-2.js"></script>
+<script src="assets/data-extra.js"></script>
+<script src="assets/data-extra-tecnico.js"></script>
+<script src="assets/data-cargos.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
